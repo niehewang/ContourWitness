@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and include the commit you used."
+title: "ContourWitness"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Hewang
+  - family-names: Yuan
+    given-names: Xuemei
+repository-code: "https://github.com/niehewang/ContourWitness"
+keywords:
+  - medical image segmentation
+  - model fingerprinting
+  - mathematical morphology
